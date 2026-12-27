@@ -1,0 +1,22 @@
+# Dependencies & build
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Secrets & local environment (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Supabase local temp
+supabase/.temp/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
